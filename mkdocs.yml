@@ -1,0 +1,93 @@
+site_name: Python Security — Knowledge Base
+docs_dir: docs
+theme: mkdocs
+nav:
+- Home: index.md
+- Learning Path: learning-path.md
+- Introduction to Programming:
+  - Overview: 01-introduction/index.md
+  - Programowanie, języki i interpreter: 01-introduction/programming.md
+  - Instalacja, CLI, PyCharm i środowiska: 01-introduction/environment.md
+  - Składnia, komentarze i debugger: 01-introduction/syntax-debugger.md
+- Data Types & Conditions:
+  - Overview: 02-data-types-conditions/index.md
+  - Zmienne, typy, input, print i casting: 02-data-types-conditions/variables.md
+  - Operatory i warunki: 02-data-types-conditions/operators.md
+  - 'Struktury danych: list, tuple, dict, set': 02-data-types-conditions/collections.md
+  - Manipulacja tekstem i adresami IPv4: 02-data-types-conditions/strings.md
+- Loops:
+  - Overview: 03-loops/index.md
+  - For, while, range, len i sterowanie pętlą: 03-loops/loops.md
+- File System & Error Handling:
+  - Overview: 04-files-errors/index.md
+  - Obsługa wyjątków i błędów: 04-files-errors/exceptions.md
+  - 'System plików: open, tryby, read, write, close': 04-files-errors/files.md
+  - Moduły, os, sys i polecenia systemowe: 04-files-errors/modules-os.md
+  - Platform, random, datetime, time i Base64: 04-files-errors/system-modules.md
+  - Parsowanie logów i analiza informacji: 04-files-errors/log-parsing.md
+- Functions:
+  - Overview: 05-functions/index.md
+  - Funkcje, parametry, argumenty i return: 05-functions/functions.md
+  - Zakresy, namespace, magic main i zmienne specjalne: 05-functions/scope.md
+  - Rekurencja, call stack i programowanie obiektowe: 05-functions/recursion-oop.md
+  - 'Przykłady funkcji: przekazywanie argumentów, kostki i obiekty': 05-functions/practice-examples.md
+- Network Communication:
+  - Overview: 06-network-communication/index.md
+  - Socket API, TCP/UDP, klient i serwer: 06-network-communication/sockets.md
+  - Wysyłanie, odbieranie i echo communication: 06-network-communication/data-echo.md
+- Python for Security:
+  - Overview: 07-python-for-security/index.md
+  - 'Python dla Blue Team: automatyzacja i analiza bezpieczeństwa': 07-python-for-security/security-automation.md
+- Labs:
+  - Index: labs/index.md
+  - PY-01-LS1 — Installing Python: labs/py-01-ls1.md
+  - PY-01-LS2 — Comments and Print: labs/py-01-ls2.md
+  - PY-01-LS3 — PyCharm Personalization: labs/py-01-ls3.md
+  - PY-02-LS1 — Working with User Input: labs/py-02-ls1.md
+  - PY-02-LS2 — Basic Conditions: labs/py-02-ls2.md
+  - PY-02-LS3 — Advanced Conditions: labs/py-02-ls3.md
+  - PY-02-LS4 — Dictionary Lab: labs/py-02-ls4.md
+  - PY-02-LS5 — IP Address to Binary Converter: labs/py-02-ls5.md
+  - PY-02-LS6 — Data Structure: labs/py-02-ls6.md
+  - PY-03-LS1 — Range Loop: labs/py-03-ls1.md
+  - PY-03-LS2 — Loops in Nested Lists: labs/py-03-ls2.md
+  - PY-03-LS3 — Loops and Conditions: labs/py-03-ls3.md
+  - PY-03-LS4 — User Dictionary: labs/py-03-ls4.md
+  - PY-03-LS5 — While and Conditions: labs/py-03-ls5.md
+  - PY-04-LS1 — Try & Except Practice: labs/py-04-ls1.md
+  - PY-04-LS2 — Error Handling: labs/py-04-ls2.md
+  - PY-04-LS3 — Handling Files: labs/py-04-ls3.md
+  - PY-04-LS4 — Extracting Lines: labs/py-04-ls4.md
+  - PY-04-LS5 — OS Module & Open Function: labs/py-04-ls5.md
+  - PY-04-LS6 — OS Module: labs/py-04-ls6.md
+  - PY-04-LS7 — Encoding & Decoding the Secret: labs/py-04-ls7.md
+  - PY-04-LS8 — Copying Files: labs/py-04-ls8.md
+  - PY-04-LS9 — Open Questions: labs/py-04-ls9.md
+  - PY-05-LS1 — Calculator: labs/py-05-ls1.md
+  - PY-05-LS2 — Returning Lists: labs/py-05-ls2.md
+  - PY-05-LS3 — Scope Behavior: labs/py-05-ls3.md
+  - PY-05-LS4 — Main Identification: labs/py-05-ls4.md
+  - PY-05-LS5 — Bullseye: labs/py-05-ls5.md
+  - PY-05-LS6 — Recursive Search: labs/py-05-ls6.md
+  - PY-05-LS7 — Directory Listing: labs/py-05-ls7.md
+  - PY-05-LS8 — Car Creation: labs/py-05-ls8.md
+  - PY-06-LS1 — Server Socket: labs/py-06-ls1.md
+  - PY-06-LS2 — Client Socket: labs/py-06-ls2.md
+  - PY-06-LS3 — Test Communication: labs/py-06-ls3.md
+  - PY-06-LS4 — Login: labs/py-06-ls4.md
+  - PY-07-LS1 — ARP Spoof Detector: labs/py-07-ls1.md
+  - Cywar: labs/cywar-challenges.md
+- Projects:
+  - Overview: projects/index.md
+  - Network Attacker: projects/network-attacker.md
+- Reference:
+  - Indeks funkcji i komend: reference/commands.md
+  - Słownik pojęć: reference/glossary.md
+  - Protokoły i porty: reference/protocols-ports.md
+  - Narzędzia: reference/tools.md
+  - Odnośniki: reference/resources.md
+- Examples: examples/index.md
+markdown_extensions:
+- fenced_code
+- tables
+- toc
