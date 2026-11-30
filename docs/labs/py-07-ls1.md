@@ -62,7 +62,7 @@ if __name__ == '__main__':
 
 ## Wyniki, wyjaśnienia i uwagi
 
-Wynik laboratoryjny: MAC `08-00-27-1b-40-96`, wpisy z datą 2020-12-06. Duplikat MAC jest wskaźnikiem wymagającym weryfikacji, nie jednoznacznym dowodem ataku (proxy ARP, HA, wiele IP na jednym interfejsie). Kod jest rekonstrukcją z poprawionym filtrowaniem, przeznaczony głównie dla formatu Windows `arp -a`; format Linux/macOS może wymagać innego parsera. Nie odtwarzano aktywnej procedury zatruwania ARP.
+Wynik laboratoryjny: MAC `08-00-27-1b-40-96`. Duplikat MAC jest wskaźnikiem wymagającym weryfikacji, nie jednoznacznym dowodem ataku (proxy ARP, HA, wiele IP na jednym interfejsie). Kod jest rekonstrukcją z poprawionym filtrowaniem, przeznaczony głównie dla formatu Windows `arp -a`; format Linux/macOS może wymagać innego parsera. Nie odtwarzano aktywnej procedury zatruwania ARP.
 
 [← Wszystkie laboratoria](index.md)
 
