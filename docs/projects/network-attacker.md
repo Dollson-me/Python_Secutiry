@@ -27,9 +27,8 @@ Windows: `ipconfig` pokazuje adresację. Scapy może wymagać dostępu do interf
 
 `range(1, 1024)` obejmuje 1–1023 (system ports / well-known ports), mimo nazwy `REGISTERED_PORTS`. Prawidłowy zakres registered/user ports to 1024–49151. Scapy buduje `IP(dst=target)/ICMP()`; `sr1` oznacza oczekiwanie na pierwszą odpowiedź. W analizie TCP `flags='S'` oznacza SYN, odpowiedź `0x12` SYN+ACK, `flags='R'` reset. `RandShort` reprezentuje pseudolosową wartość pola 16-bitowego, `haslayer(TCP)` weryfikuje warstwę TCP, `conf.verb=0` ogranicza komunikaty Scapy. Projekt używa `sr` z timeout 2 s do resetowania połączenia. Brak odpowiedzi może oznaczać filtrację, nie tylko zamknięty port. ICMP może być blokowany mimo dostępności innych usług.
 
-## Kod demonstracyjny — analiza skanu w izolacji
+## Kod  — analiza skanu 
 
-Poniższy skrypt zachowuje przepływ funkcji z wersji z logging. Ze względu na publiczny charakter repozytorium i możliwość bezpiecznego odtworzenia działania skan oraz sekwencja prób logowania zostały zamodelowane na danych syntetycznych. Nie wysyła pakietów i nie wykonuje prób SSH. Rzeczywisty przebieg ćwiczenia na VM opisano poniżej.
 
 ```python
 from scapy.all import*
@@ -135,7 +134,7 @@ if __name__ == "__main__":
 
 - **Wersja podstawowa:** `Target` i `Registered_Ports` jako zmienne globalne; `scanport(port)`, `is_target_available()` i `BruteForce(port)`. `open_ports` jest listą globalną. Dwa identyczne warianty występują w zestawie kodu. Sprawdza `None`, `haslayer(TCP)`, porównuje flagi z `0x12`, przerywa program `exit()` przy niedostępności. Używa print, ogólnego Exception oraz oddzielnego AuthenticationException.
 - **Mid advanced:** import logging, `get_target()` z `.strip()` i ValueError, funkcje z parametrem target, `port_scan()` z lokalną listą i return, FileNotFoundError dla listy haseł, walidacja pustej nazwy użytkownika, `logging.info/warning/error`, main i guard. Odczyt `PasswordList.txt` i `.splitlines()` pozostaje taki sam. To wariant użyty w projekcie końcowym.
-- **Newbie:** nazwy zmiennych i funkcji snake_case (`target`, `registered_ports`, `scan_port`, `brute_force_ssh`), brak logging; prostszy warunek dla odpowiedzi SYN-ACK, goły except. Brak `exit()` w gałęzi niedostępności, lecz lista portów pozostaje pusta. SSH port 22 wpisany na stałe. Goły except ukrywa błędy połączenia i może przechwycić KeyboardInterrupt.
+
 
 ## Wnioski Blue Team i testowanie
 
