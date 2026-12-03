@@ -100,8 +100,7 @@ Samodzielna baza wiedzy o Pythonie: od podstaw programowania i środowiska przez
 - [Pythontic — socket.listen](https://pythontic.com/modules/socket/listen)
 - [Tru64 UNIX — socket buffer](https://www3.physnet.uni-hamburg.de/physnet/Tru64-Unix/HTML/APS2WDTE/DOCU_003.HTM)
 - [W3resource — exercises](https://www.w3resource.com/python-exercises/python-basic-exercises.php)
-- [Cywar Challenges](https://cywar.hackeru.com/challenges)
-- [Cywar Fireflies](https://cywar.hackeru.com/challenges/fireflies)
+
 
 ## Dodatkowa dokumentacja (uzupełnienie)
 
@@ -122,4 +121,3 @@ Samodzielna baza wiedzy o Pythonie: od podstaw programowania i środowiska przez
 - [IANA port registry](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml)
 - [MkDocs](https://www.mkdocs.org/)
 
-Część historycznych odnośników może przekierowywać lub już nie działać. Adresy z nieczytelnymi separatorami odtworzono, nie potwierdzono ich dostępności online.
