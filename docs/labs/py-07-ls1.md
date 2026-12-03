@@ -25,39 +25,49 @@ Przygotuj Kali Live (VirtualBox, RAM 2048 MB, VHD dynamiczny 50 GB lub 20 GB, IS
 ## Rozwiązanie
 
 ```python
-import re
 import os
+import time
 from datetime import datetime
 
-def arp_table_extraction(text=None):
-    if text is None:
-        text = os.popen('arp -a').read()
-    addresses = {}
-    for line in text.splitlines():
-        found = re.search(r'(\d+\.\d+\.\d+\.\d+)\s+((?:[0-9a-fA-F]{2}[:-]){5}[0-9a-fA-F]{2})', line)
-        if found:
-            ip, mac = found.groups()
-            mac = mac.lower().replace(':', '-')
-            if mac != 'ff-ff-ff-ff-ff-ff':
-                addresses[ip] = mac
-    return addresses
 
-def create_log(message):
-    with open('log.txt', 'a', encoding='utf-8') as log:
-        log.write(message + '\nDate: {}\n'.format(datetime.now()))
+def arp_table_extraction():
+    arp_table = os.popen("arp -a").read()
+    arp_table_lines = arp_table.splitlines()
+    addresses = {}
+    for line in arp_table_lines:
+        if "ff-ff-ff-ff-ff-ff" in line or "ff:ff:ff:ff:ff:ff" in line:
+            break
+        if arp_table_lines.index(line) > 2:
+            ip, mac, _type = line.split()
+            addresses[ip] = mac
+
+    identify_duplication(addresses)
+
 
 def identify_duplication(addresses):
     tmp_mac_lst = []
+    print("Scanning...")
+    time.sleep(3)
     for mac in addresses.values():
         if mac in tmp_mac_lst:
-            message = 'Arp Spoofed!\nThe address is:' + mac
-            print(message)
-            create_log(message)
+            print("Finished scanning")
+            create_log("Arp Spoofed!\nThe address is:" + mac)
+            break
         tmp_mac_lst.append(mac)
 
-if __name__ == '__main__':
-    sample = '10.0.0.1 08-00-27-1b-40-96 dynamic\n10.0.0.10 08-00-27-1b-40-96 dynamic'
-    identify_duplication(arp_table_extraction(sample))
+
+def create_log(message):
+    print("Generating logs...")
+    time.sleep(3)
+    date = datetime.now()
+    with open("log.txt", "a") as log:
+        log.write(message + "\nDate: {}\n\n".format(date))
+    print("The event is logged in log.txt")
+
+
+if __name__ == "__main__":
+    arp_table_extraction()
+
 ```
 
 ## Wyniki, wyjaśnienia i uwagi
