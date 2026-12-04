@@ -1,34 +1,37 @@
-# Python Security — Blue Team Knowledge Base
+# Python Security — Blue Team
 
-Samodzielna baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funkcje i komunikację sieciową po analizę bezpieczeństwa. Każdy dział obejmuje definicje, przykłady i laboratoria. Ćwiczenia wykonuj w odizolowanym środowisku z własnymi danymi. Wersje historyczne i rekonstrukcje są oznaczone; nie należy traktować przykładowych kodów jako produkcyjnych.
+Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funkcje i komunikację sieciową po analizę bezpieczeństwa. Każdy dział obejmuje definicje, przykłady i laboratoria. Ćwiczenia wykonuj w odizolowanym środowisku z własnymi danymi. Wersje historyczne i rekonstrukcje są oznaczone; nie należy traktować przykładowych kodów jako produkcyjnych.
 
-## Nawigacja
+## Learning Path
 
 - [Learning Path](LEARNING-PATH.md)
-- [Wszystkie laboratoria](docs/labs/index.md)
-- [Projekty końcowe](docs/projects/index.md)
 
-| Dział | Wiedza |
-|---|---|
-| 01 | [Introduction to Programming](docs/01-introduction/index.md) |
-| 02 | [Data Types & Conditions](docs/02-data-types-conditions/index.md) |
-| 03 | [Loops](docs/03-loops/index.md) |
-| 04 | [File System & Error Handling](docs/04-files-errors/index.md) |
-| 05 | [Functions](docs/05-functions/index.md) |
-| 06 | [Network Communication](docs/06-network-communication/index.md) |
-| 07 | [Python for Security](docs/07-python-for-security/index.md) |
+## Knowledge Base 
 
-- [Skrypty Python (.py)](docs/examples/index.md)
+1. [Introduction to Programming](docs/01-introduction/index.md) 
+2. [Data Types & Conditions](docs/02-data-types-conditions/index.md) 
+3. [Loops](docs/03-loops/index.md) 
+4. [File System & Error Handling](docs/04-files-errors/index.md) 
+5. [Functions](docs/05-functions/index.md) 
+6. [Network Communication](docs/06-network-communication/index.md) 
+7. [Python for Security](docs/07-python-for-security/index.md) 
+
+- [Laboratories](docs/labs/index.md)
+- [Python Scripts(.py)](docs/examples/index.md)
+
+## Final Project
+
+- [Final Projects](docs/projects/index.md)
 
 ## Reference
 
-- [Indeks funkcji i komend](docs/reference/commands.md)
-- [Słownik pojęć](docs/reference/glossary.md)
-- [Protokoły i porty](docs/reference/protocols-ports.md)
-- [Narzędzia](docs/reference/tools.md)
-- [Odnośniki](docs/reference/resources.md)
+- [Commands Reference](docs/reference/commands.md)
+- [Glossary](docs/reference/glossary.md)
+- [Protocols & Ports](docs/reference/protocols-ports.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
 
-## Programy, środowiska i technologie
+## Tools & Software
 
 | Nazwa | Przeznaczenie |
 |---|---|
