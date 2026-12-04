@@ -1,6 +1,6 @@
 # Python Security — Blue Team
 
-Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funkcje i komunikację sieciową po analizę bezpieczeństwa. Każdy dział obejmuje definicje, przykłady i laboratoria. Ćwiczenia wykonuj w odizolowanym środowisku z własnymi danymi. Wersje historyczne i rekonstrukcje są oznaczone; nie należy traktować przykładowych kodów jako produkcyjnych.
+Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funkcje i komunikację sieciową po analizę bezpieczeństwa. Każdy dział obejmuje definicje, przykłady i laboratoria.
 
 ## Learning Path
 
