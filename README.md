@@ -2,63 +2,37 @@
 
 Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funkcje i komunikację sieciową po analizę bezpieczeństwa. Każdy dział obejmuje definicje, przykłady i laboratoria.
 
-## Learning Path
-
 - [Learning Path](LEARNING-PATH.md)
+- [Final Projects: NetAttacker/ARPspoof](docs/projects/index.md)
 
-## Knowledge Base 
-
-1. [Introduction to Programming](docs/01-introduction/index.md) 
-2. [Data Types & Conditions](docs/02-data-types-conditions/index.md) 
-3. [Loops](docs/03-loops/index.md) 
-4. [File System & Error Handling](docs/04-files-errors/index.md) 
-5. [Functions](docs/05-functions/index.md) 
-6. [Network Communication](docs/06-network-communication/index.md) 
-7. [Python for Security](docs/07-python-for-security/index.md) 
-
-- [Laboratories](docs/labs/index.md)
-- [Python Scripts(.py)](docs/examples/index.md)
-
-## Final Project
-
-- [Final Projects](docs/projects/index.md)
-
-## Reference
+### Reference
 
 - [Commands Reference](docs/reference/commands.md)
 - [Glossary](docs/reference/glossary.md)
 - [Protocols & Ports](docs/reference/protocols-ports.md)
 - [Tools & Software](docs/reference/tools.md)
 - [Resources](docs/reference/resources.md)
+- [Laboratories](docs/labs/index.md)
+- [Python Scripts(.py)](docs/examples/index.md)
 
-## Tools & Software
+### Tools & Software
 
 | Nazwa | Przeznaczenie |
 |---|---|
 | Python 3 / CPython | Interpreter, bytecode, standard library |
-| Python 2 | Legacy; nie używać do nowych skryptów |
 | Jython | Implementacja dla JVM |
 | IronPython | Implementacja .NET |
 | PyCharm / JetBrains | IDE, projekt, venv, debug, pakiety |
 | IDLE | Shell i edytor Python |
 | CMD / PowerShell / Terminal | CLI, polecenia systemowe, uruchamianie skryptów |
-| pip / PyPI / venv | Instalacja zależności i izolacja projektu |
-| VirtualBox | VM i izolowana sieć laboratoryjna |
-| Kali Linux Live | Środowisko testowe, Netcat, ip a |
-| Windows / macOS / Linux / UNIX | Platformy wykonawcze |
-| Netcat (nc, netcat) | Nasłuch i testowanie TCP/UDP |
+| Platformy wykonawcze | Windows / macOS / Linux / UNIX |
+| Netcat | Nasłuch i testowanie TCP/UDP |
 | Scapy | Pakiety, warstwy IP/TCP/ICMP |
 | Paramiko | SSH2, klient i transport |
-| OpenSSH for Windows | Serwer SSH w VM testowej |
-| Wireshark / Npcap | Analiza ruchu i dostęp pakietowy (Npcap: uzupełnienie) |
-| Cywar / HackerU | Ćwiczenia Troll, Blocks, Fireflies |
-| Canvas / Hackampus | Środowisko kursowe, instalatory i materiały |
-| C / C++ / C# / Java / Swift / PHP / JavaScript / ActionScript / LISP | Języki porównawcze |
+| Wireshark / Npcap | Uzupełnienie |
 | JVM / .NET | Platformy wykonawcze |
-| SIEM | Korelacja i automatyzacja zdarzeń |
-| MkDocs / GitHub | Publikowanie wiki (uzupełnienie) |
 
-## Moduły i biblioteki Python
+### Moduły i biblioteki Python
 
 | Moduł | Zastosowanie |
 |---|---|
@@ -69,13 +43,12 @@ Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funk
 | `datetime / time` | Daty, formaty, opóźnienie |
 | `base64` | Kodowanie bajtów |
 | `socket` | TCP/UDP i IPC |
-| `math` | pi i obliczenia |
 | `signal` | Sygnały OS |
 | `logging` | Poziomy i format logów |
 | `scapy / paramiko` | Pakiety i SSH |
-| `subprocess / shutil / io / re / ipaddress` | Uzupełnienia: bezpieczne procesy, kopie, błędy I/O, parsery, IPv4 |
+| `subprocess / shutil / io / re / ipaddress` | bezpieczne procesy, kopie, błędy I/O, parsery, IPv4 |
 
-## Odnośniki techniczne
+### Odnośniki techniczne
 
 - [Python downloads](https://www.python.org/downloads/)
 - [PyCharm downloads](https://www.jetbrains.com/pycharm/download/)
@@ -105,7 +78,7 @@ Baza wiedzy o Pythonie: od podstaw programowania i środowiska przez pliki, funk
 - [W3resource — exercises](https://www.w3resource.com/python-exercises/python-basic-exercises.php)
 
 
-## Dodatkowa dokumentacja (uzupełnienie)
+### Dodatkowa dokumentacja (uzupełnienie)
 
 - [Python official docs](https://docs.python.org/3/)
 - [Python venv](https://docs.python.org/3/library/venv.html)
