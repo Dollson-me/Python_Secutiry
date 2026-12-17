@@ -130,11 +130,6 @@ if __name__ == "__main__":
 4. Po potwierdzeniu etapu SSH i podaniu konta testowego `win10test`, program odczytał listę haseł (`with open(..., 'r')`, `read().splitlines()`). Wykorzystano `paramiko.SSHClient()`, w kodzie `AutoAddPolicy()` i `connect(..., timeout=1)`. To podejście jest nieodpowiednie dla niezaufanych hostów i produkcji. Nieznany klucz należy zweryfikować; nie zapisuj haseł do logów.
 5. Kolejne błędne próby dały `Authentication (password) failed.` i komunikaty połączenia z `OpenSSH_for_Windows_7.7`; pojawił się następnie sukces uwierzytelnienia, a program zakończył się z exit code 0. W raporcie testowym sukces nastąpił dla laboratoryjnego słabego hasła. Nie publikujemy listy haseł ani wartości sukcesu w kodzie wiki.
 
-## Wersje skryptu i różnice
-
-- **Wersja podstawowa:** `Target` i `Registered_Ports` jako zmienne globalne; `scanport(port)`, `is_target_available()` i `BruteForce(port)`. `open_ports` jest listą globalną. Dwa identyczne warianty występują w zestawie kodu. Sprawdza `None`, `haslayer(TCP)`, porównuje flagi z `0x12`, przerywa program `exit()` przy niedostępności. Używa print, ogólnego Exception oraz oddzielnego AuthenticationException.
-- **Mid advanced:** import logging, `get_target()` z `.strip()` i ValueError, funkcje z parametrem target, `port_scan()` z lokalną listą i return, FileNotFoundError dla listy haseł, walidacja pustej nazwy użytkownika, `logging.info/warning/error`, main i guard. Odczyt `PasswordList.txt` i `.splitlines()` pozostaje taki sam. To wariant użyty w projekcie końcowym.
-
 
 ## Wnioski Blue Team i testowanie
 
