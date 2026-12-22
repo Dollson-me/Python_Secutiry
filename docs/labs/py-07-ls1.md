@@ -12,7 +12,7 @@ Pobierz wynik `arp -a` przez os.popen().read(), podziel na wiersze `splitlines()
 
 ### Task 2 — wykrywanie duplikacji
 
-Przekaż słownik do funkcji identyfikacji, przechodź przez wartości i porównuj ze zgromadzonymi MAC; dla duplikatu wypisz ostrzeżenie. W ćwiczeniu użyto `time.sleep(3)` do demonstracji opóźnienia.
+Przekaż słownik do funkcji identyfikacji, przechodź przez wartości i porównuj ze zgromadzonymi MAC; dla duplikatu wypisz ostrzeżenie.
 
 ### Task 3 — logging
 
@@ -20,7 +20,7 @@ Zdefiniuj create_log(message), pobierz datetime.now(), otwórz plik log w trybie
 
 ### Task 4 — test
 
-Przygotuj Kali Live (VirtualBox, RAM 2048 MB, VHD dynamiczny 50 GB lub 20 GB, ISO 2019.3). Zamiast generować realny konflikt ARP w sieci, użyj izolowanego testu z syntetyczną tablicą zawierającą dwa IP dla jednego MAC. Zweryfikuj komunikat i wpis z datą.
+Przygotuj Kali Live (VirtualBox, RAM 2048 MB, VHD dynamiczny 50 GB lub 20 GB). Run Command 'arpspoof -i ethO -t <target IP> <spoofed IP>'
 
 ## Rozwiązanie
 
@@ -70,9 +70,6 @@ if __name__ == "__main__":
 
 ```
 
-## Wyniki, wyjaśnienia i uwagi
-
-Wynik laboratoryjny: MAC `08-00-27-1b-40-96`. Duplikat MAC jest wskaźnikiem wymagającym weryfikacji, nie jednoznacznym dowodem ataku (proxy ARP, HA, wiele IP na jednym interfejsie). Kod jest rekonstrukcją z poprawionym filtrowaniem, przeznaczony głównie dla formatu Windows `arp -a`; format Linux/macOS może wymagać innego parsera. Nie odtwarzano aktywnej procedury zatruwania ARP.
 
 [← Wszystkie laboratoria](index.md)
 
