@@ -8,7 +8,7 @@ Połączenie Scapy, Paramiko, obsługi plików, pętli, warunków, funkcji oraz 
 python -m pip install scapy paramiko
 ```
 
-Windows: `ipconfig` pokazuje adresację. Scapy może wymagać dostępu do interfejsu pakietowego (Npcap na Windows), odpowiednich uprawnień i zgodnej konfiguracji. Ostrzeżenie o Wireshark/routing nie jest dowodem błędu samego SSH. Testy wykonuje się wyłącznie w kontrolowanej VM. Dane laboratoryjne nie powinny być używane jako prawdziwe hasła.
+Windows: `ipconfig` pokazuje adresację. Scapy może wymagać dostępu do interfejsu pakietowego (Npcap na Windows), odpowiednich uprawnień i zgodnej konfiguracji. Ostrzeżenie o Wireshark/routing nie jest dowodem błędu samego SSH. Testy wykonuje się wyłącznie w kontrolowanej VM.
 
 ## Projekt funkcji
 
@@ -110,7 +110,7 @@ def main():
             if 22 in open_ports:
                 response = input("Port 22 is open. Do you want to perform a brute-force attack on it? (y/n): ").lower()
                 if response == 'y':
-                    brute_force_ssh(target, 22)
+                    brute_force_ssh(target, port: 22)
         else:
             logging.warning(f"Target {target} is not available. Exiting.")
     except Exception as e:
@@ -124,19 +124,13 @@ if __name__ == "__main__":
 
 ## Przebieg i wynik pierwotnego testu laboratoryjnego
 
-1. Zainstalowano Scapy i Paramiko w środowisku projektu. Utworzono `PasswordList.txt` z testowymi wpisami (jeden na wiersz; widoczna także pusta linia).
+1. Zainstalowano Scapy i Paramiko w środowisku projektu. Utworzono `PasswordList.txt` z testowymi wpisami.
 2. Włączono własną VM Windows z usługą SSH, potwierdzono IPv4 przez ipconfig: 192.168.56.101, maska /24.
 3. Wprowadzono adres VM do programu. Funkcja dostępności wysłała ICMP; pozytywny wynik uruchomił skan portów 1–1023. W konsoli odnotowano otwarte porty 22, 135, 139, 445 i koniec skanu.
-4. Po potwierdzeniu etapu SSH i podaniu konta testowego `win10test`, program odczytał listę haseł (`with open(..., 'r')`, `read().splitlines()`). Wykorzystano `paramiko.SSHClient()`, w kodzie `AutoAddPolicy()` i `connect(..., timeout=1)`. To podejście jest nieodpowiednie dla niezaufanych hostów i produkcji. Nieznany klucz należy zweryfikować; nie zapisuj haseł do logów.
-5. Kolejne błędne próby dały `Authentication (password) failed.` i komunikaty połączenia z `OpenSSH_for_Windows_7.7`; pojawił się następnie sukces uwierzytelnienia, a program zakończył się z exit code 0. W raporcie testowym sukces nastąpił dla laboratoryjnego słabego hasła. Nie publikujemy listy haseł ani wartości sukcesu w kodzie wiki.
+4. Po potwierdzeniu etapu SSH i podaniu konta testowego `win10test`, program odczytał listę haseł (`with open(..., 'r')`, `read().splitlines()`). Wykorzystano `paramiko.SSHClient()`, w kodzie `AutoAddPolicy()` i `connect(..., timeout=1)`. To podejście jest nieodpowiednie dla niezaufanych hostów i produkcji.
+5. Kolejne błędne próby dały `Authentication (password) failed.` i komunikaty połączenia z `OpenSSH_for_Windows_7.7`; pojawił się następnie sukces uwierzytelnienia, a program zakończył się z exit code 0. W raporcie testowym sukces nastąpił dla laboratoryjnego hasła.
 
 
-## Wnioski Blue Team i testowanie
-
-- Seria zdarzeń nieudanego logowania zakończona sukcesem jest przesłanką do korelacji; analizuj konto, źródło, czas, host i aktywność po logowaniu. Sam sukces nie dowodzi włamania.
-- Nie loguj haseł, zastosuj klucze SSH, znane host keys, ograniczenie ekspozycji usługi, monitorowanie i politykę ograniczania prób.
-- Weryfikuj kod przez testy funkcji, fixture danych, statusy i czas. Rozdziel brak odpowiedzi, zamknięty port, błąd transportu i błąd uwierzytelnienia.
-- Syntetyczny test daje porty 22, 135, 139, 445 i serię 9 nieudanych zdarzeń przed sukcesem (przykładowa liczba w symulacji, nie pomiar z rzeczywistej sieci).
 
 [← Projekty](index.md)
 
